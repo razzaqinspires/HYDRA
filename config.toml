@@ -1,0 +1,12 @@
+[hydra]
+interval = 10
+
+[[targets]]
+name = "EIDOLON"
+url = "http://localhost:8080"
+type = "api"
+
+[[targets]]
+name = "ARGUS"
+url = "http://localhost:8081/status"
+type = "api"
