@@ -2,6 +2,10 @@
 name = "hydra_core"
 version = "3.0.0"
 edition = "2021"
+authors = ["Arifi Razzaq <arifi.razzaq@example.com>"]
+description = "A powerful, self-healing core for autonomous asset management."
+license = "MIT"
+repository = "https://github.com/razzaqinspires/HYDRA"
 
 [dependencies]
 reqwest = { version = "0.11", features = ["json"] }
