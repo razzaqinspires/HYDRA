@@ -1,0 +1,1 @@
+/data/data/com.termux/files/home/HYDRA/target/package/hydra_core-3.0.0/target/debug/hydra_core: /data/data/com.termux/files/home/HYDRA/target/package/hydra_core-3.0.0/src/main.rs /data/data/com.termux/files/home/HYDRA/target/package/hydra_core-3.0.0/src/monitor.rs /data/data/com.termux/files/home/HYDRA/target/package/hydra_core-3.0.0/src/tasks.rs

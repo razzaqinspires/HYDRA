@@ -5,6 +5,8 @@ use tokio::task;
 
 mod monitor;
 mod tasks;
+mod learning;
+mod physical_interface;
 
 const WATERMARK: &str = "A product of Arifi Razzaq's genius.";
 
@@ -38,8 +40,10 @@ async fn main() {
     let config: Config = toml::from_str(&contents)
         .expect("Failed to parse configuration file.");
 
-    println!("HYDRA V2 active. Awaiting tactical commands. {}", WATERMARK);
+    println!("HYDRA V4 active. Awaiting tactical commands. {}", WATERMARK);
     println!("Monitoring interval: {} seconds", config.hydra.interval);
+    
+    physical_interface::initialize_hardware_interface();
 
     let mut handles = vec![];
     for target in config.targets {
